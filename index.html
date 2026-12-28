@@ -169,9 +169,31 @@ const cost=(id,n)=>n/P[id].ref*refPrice(id);
 const rcost=r=>Object.entries(R[r]?.[2]||{}).reduce((a,[i,n])=>a+cost(i,n),0);
 const meal=(d,i)=>{const m=st.meals[iso(d)+'_'+i]||{};return{...m,r:m.r||plan(d,i)}};
 
+/* Sincronização entre telemóveis (Supabase). A chave é pública; o que protege os dados é o código da casa. */
+const SB={url:'',key:''};
+const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');v===null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
+let casa=LS('casa'),dirty=LS('dirty')||{},syncing=false,again=false,syncT,syncAt=0,syncErr='';
+const SYNCED=c=>c in st&&c!=='web'&&c!=='photos';
+function mark(c,i){if(!casa||!SYNCED(c))return;dirty[c+'/'+i]=(dirty[c+'/'+i]||0)+1;LS('dirty',dirty);clearTimeout(syncT);syncT=setTimeout(sync,400)}
+async function rpc(code,since,docs){const r=await fetch(SB.url+'/rest/v1/rpc/tacho_sync',{method:'POST',headers:{'Content-Type':'application/json',apikey:SB.key},body:JSON.stringify({p_code:code,p_since:since,p_docs:docs})});
+ if(r.ok)return r.json();const e=await r.json().catch(()=>({}));throw Error(e.code==='28000'?'codigo':'servidor')}
+function applyDocs(docs){let n=0;for(const{c,i,v}of docs){if(!SYNCED(c)||!/^[\w-]{1,80}$/.test(i)||dirty[c+'/'+i])continue;const was=JSON.stringify(st[c][i]);if(v&&typeof v==='object')st[c][i]=v;else delete st[c][i];if(was!==JSON.stringify(st[c][i]))n++}
+ if(n){localStorage.setItem('dd',JSON.stringify({...st,web:{}}));if(st.conf.near)near=new Set(st.conf.near.list)}return n}
+async function sync(){if(!casa||!SB.url)return;if(syncing){again=true;return}syncing=true;let n=0,had=syncErr;
+ try{do{again=false;const sent=Object.entries(dirty).slice(0,300),docs=sent.map(([k])=>{const[c,i]=k.split('/');return{c,i,v:st[c]?.[i]??null}}),code=casa.code;
+   const out=await rpc(code,casa.rev,docs);if(casa?.code!==code)break;for(const[k,v]of sent)if(dirty[k]===v)delete dirty[k];LS('dirty',dirty);n+=applyDocs(out.docs);casa.rev=out.rev;LS('casa',casa);if(Object.keys(dirty).length)again=true}while(again);
+  syncErr='';syncAt=Date.now()}catch(e){syncErr=e.message==='codigo'?'Código recusado.':'Sem ligação. Envio quando houver internet.'}
+ syncing=false;if(n||had!==syncErr)render()}
+async function joinCasa(raw){const code=String(raw).toUpperCase().replace(/[^0-9A-Z]/g,'');if(code.length!==16){msg='O código tem 16 letras e números.';return render()}
+ try{const out=await rpc(code,0,[]);dirty={};const remote=new Set(out.docs.map(d=>d.c+'/'+d.i));applyDocs(out.docs);casa={code,rev:out.rev};LS('casa',casa);
+  for(const c in st)if(SYNCED(c))for(const i in st[c])if(!remote.has(c+'/'+i))dirty[c+'/'+i]=1;LS('dirty',dirty);msg='Ligados. O que um fizer aparece no outro.';render.force=1;render();await sync()}
+ catch(e){msg=e.message==='codigo'?'Esse código não existe. Confirmem letra a letra.':'Não consegui ligar. Vejam a internet e tentem de novo.';render()}}
+const codeText=()=>casa.code.match(/.{4}/g).join('-');
+function casaCard(){if(!SB.url)return'';return casa?`<div class="c"><b class="hl">Partilhado entre os dois</b><p class="${syncErr?'w':'ok'}">${syncErr||(Object.keys(dirty).length?'A enviar…':'Tudo sincronizado.')}</p><p class="m">Código da casa, para ligar o outro telemóvel:</p><p><b style="font-size:19px;letter-spacing:.04em">${esc(codeText())}</b></p><p class="m">Quem tiver o código vê e altera tudo. Não o publiquem.</p><div class="r"><button data-a="copycasa">Copiar código</button><button data-a="leave">Desligar este aparelho</button></div></div>`
+ :`<div class="c"><b class="hl">Partilhar entre os dois</b><p>Escrevam o mesmo código nos dois telemóveis para terem a mesma lista, despensa e gastos.</p><p><input type="text" id="casa_c" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Código da casa" style="width:100%"></p><button class="p" data-a="join">Ligar</button></div>`}
 async function save(col,id,val){
  if(val===null)delete st[col][id];else st[col][id]=val;
- try{if(db){const ref=db.doc(col+'/'+id);val===null?await ref.delete():await ref.set(val)}else localStorage.setItem('dd',JSON.stringify({...st,web:{}}))}
+ try{if(db){const ref=db.doc(col+'/'+id);val===null?await ref.delete():await ref.set(val)}else{localStorage.setItem('dd',JSON.stringify({...st,web:{}}));mark(col,id)}}
  catch(err){msg='Não gravou: '+(err.message||err.code||'sem permissão')}
  render()}
 
@@ -327,7 +349,7 @@ precos(){const key=(id,S)=>id+'__'+STORES.indexOf(S),dbt=id=>[...near].some(S=>s
  return `${seg()}${liveCard()}<details class="c"><summary>Lojas que entram na comparação (${near.size})</summary>${STORES.map(S=>`<label class="r" style="min-height:44px"><input type="checkbox" data-c="near" value="${S}" ${near.has(S)?'checked':''}> ${S}</label>`).join('')}</details>
  `+Object.entries(P).sort((a,b)=>dbt(b[0])-dbt(a[0])).map(([id,p])=>{const b=cheapest(id);return `<details class="c" data-id="${id}" ${openP.has(id)?'open':''}><summary><span class="g">${p.e} <b>${p.n}</b><br><span class="m">${b?b.S:'só estimativa'}${dbt(id)?' <span class="w">por confirmar</span>':''}</span></span>${b?trend(id,b.S):''}<span class="pr">${b?eur(b.p):'~'+eur(refPrice(id))}<br><span class="m">por ${q(p.ref,p.u)}</span></span></summary>
  ${[...near].map(S=>{const v=price(id,S),w=st.web[key(id,S)],old=v&&(v[2]||ageOf(v[1])>30),fromWeb=w&&!w.doubt&&v&&v[0]===w.v[0]&&v[1]===w.v[1];return `<div class="r" style="margin-top:12px"><span class="g">${S} ${trend(id,S)}<br><span class="m ${old?'w':''}">${v?v[2]?'estimativa':(fromWeb?'site, ':'')+(ageOf(v[1])?'há '+ageOf(v[1])+' dia(s)':'hoje'):'sem preço'}</span>${fromWeb&&okUrl(w.url)?` <a class="m" target="_blank" rel="noopener" href="${esc(w.url)}">ver na loja</a>`:''}</span><input type="number" step="0.01" min="0" aria-label="${p.n}, ${S}" data-c="price" data-i="${id}" data-s="${S}" value="${v?(+v[0]).toFixed(2):''}" placeholder="€"></div>${w?.doubt?`<div class="ask">Vi <b>${eur(w.v[0])}</b> em “${esc(w.n||'produto')}”, muito diferente do habitual ou fora do site da loja. ${okUrl(w.url)?`<a target="_blank" rel="noopener" href="${esc(w.url)}">Confirmar na página</a>`:''}<div class="r" style="margin-top:8px"><button data-a="wok" data-k="${key(id,S)}">Está certo</button><button data-a="wno" data-k="${key(id,S)}">Ignorar</button></div></div>`:''}`}).join('')}</details>`}).join('')},
-app(){return `${seg()}<div class="c"><b class="hl">Instalar</b>${matchMedia('(display-mode: standalone)').matches||navigator.standalone?'<p>Já está instalada neste aparelho.</p>':installEvt?'<p>Fica com ícone próprio e abre sem internet.</p><button class="p" data-a="pwa">Instalar a app</button>':'<p><b>iPhone:</b> no Safari, Partilhar e “Adicionar ao ecrã principal”.</p><p><b>Android:</b> no Chrome, ⋮ e “Instalar aplicação”.</p>'}<p class="m">Atualiza-se sozinha quando há uma versão nova.</p></div>
+app(){return `${seg()}${casaCard()}<div class="c"><b class="hl">Instalar</b>${matchMedia('(display-mode: standalone)').matches||navigator.standalone?'<p>Já está instalada neste aparelho.</p>':installEvt?'<p>Fica com ícone próprio e abre sem internet.</p><button class="p" data-a="pwa">Instalar a app</button>':'<p><b>iPhone:</b> no Safari, Partilhar e “Adicionar ao ecrã principal”.</p><p><b>Android:</b> no Chrome, ⋮ e “Instalar aplicação”.</p>'}<p class="m">Atualiza-se sozinha quando há uma versão nova.</p></div>
  
  <details class="c"><summary>Cópia de segurança (passar dados entre versões)</summary><p><textarea id="bk" rows="4" style="width:100%"></textarea></p><div class="r"><button data-a="exp">Copiar os nossos dados</button><button data-a="imp">Importar o que colei</button></div></details>`}
 };
@@ -356,6 +378,9 @@ document.addEventListener('click',async ev=>{const t=ev.target.closest('[data-ta
  if(a==='wok'){const w={...st.web[k],doubt:0};return save('web',k,w)}
  if(a==='wno')return save('web',k,null);
  if(a==='install'){try{await desktop.install.request();inst=await desktop.install.state()}catch{msg='A instalação não avançou.'}return render()}
+ if(a==='join')return joinCasa($('#casa_c').value);
+ if(a==='copycasa'){try{await navigator.clipboard.writeText(codeText());msg='Código copiado.'}catch{msg='Copiem o código à mão.'}return render()}
+ if(a==='leave'){if(Object.keys(dirty).length){await sync();if(Object.keys(dirty).length){msg='Ainda há alterações por enviar. Tentem com internet.';return render()}}casa=null;LS('casa',null);msg='Este aparelho ficou com uma cópia, mas já não sincroniza.';return render()}
  if(a==='pwa'){installEvt.prompt();await installEvt.userChoice;installEvt=null;return render()}
  if(a==='hist'){hist=!hist;enter=1;scrollTo(0,0);return render()}
  if(a==='shop'){shopAt=k;return render()}
@@ -428,5 +453,5 @@ document.addEventListener('change',async ev=>{const t=ev.target,c=t.dataset.c;if
  use('desktop').then(async x=>{if(!x?.install)return;desktop=x;try{inst=await x.install.state()}catch{}render()})})();
 window.claude?.hot?.snapshot?.(()=>({tab,sub,dayI,draft,shopAt}));
 window.claude?.hot?.ready?.(d=>{if(!d?.tab||!V[d.tab])return;({tab,sub,dayI,draft,shopAt}=d);render()});
-loadPrices();setInterval(loadPrices,18e5);addEventListener('visibilitychange',()=>{if(!document.hidden)loadPrices()});navigator.storage?.persist?.();
+loadPrices();setInterval(loadPrices,18e5);sync();setInterval(()=>{if(!document.hidden)sync()},8000);addEventListener('online',sync);addEventListener('visibilitychange',()=>{if(!document.hidden){loadPrices();sync()}});navigator.storage?.persist?.();
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');</script></body></html>

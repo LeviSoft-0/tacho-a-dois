@@ -3,7 +3,7 @@ on:
   push: {branches: [main]}
   workflow_dispatch:
   schedule:
-    - cron: '23 5,10,15,20 * * *'
+    - cron: '23 4-22/2 * * *'
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: app, cancel-in-progress: false}
 jobs:
@@ -16,6 +16,7 @@ jobs:
       - name: Ler preços
         if: github.event_name != 'push' || contains(github.event.head_commit.message, '[precos]')
         continue-on-error: true
+        env: {FORCAR: "${{ github.event_name != 'schedule' && '1' || '' }}"}
         run: python3 scripts/prices.py
       - name: Guardar preços
         run: |

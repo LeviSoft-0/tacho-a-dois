@@ -108,6 +108,8 @@ def run(store):
 
 def main():
     old = json.load(open('prices.json', encoding='utf8')) if os.path.exists('prices.json') else {'web': {}}
+    age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(old['at'])).total_seconds() / 3600 if old.get('at') else 99
+    if age < 3.5 and not os.environ.get('FORCAR'): return print(f'preços com {age:.1f} h: ainda recentes')
     web, today, n = old['web'], datetime.date.today().isoformat(), 0
     with ThreadPoolExecutor(3) as ex: res = list(ex.map(run, ['Continente', 'Pingo Doce', 'Auchan']))
     for store, rows in res:
