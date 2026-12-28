@@ -1,1 +1,725 @@
-{"at":"2026-12-28T13:00:00+00:00","web":{}}
+{
+ "at": "2026-12-28T13:29:39+00:00",
+ "web": {
+  "acucar__0": {
+   "v": [
+    0.89,
+    "2026-12-28",
+    0
+   ],
+   "n": "Açúcar Branco Continente",
+   "url": "https://www.continente.pt/produto/acucar-branco-continente-8786957.html",
+   "doubt": 0
+  },
+  "acucar__1": {
+   "v": [
+    0.89,
+    "2026-12-28",
+    0
+   ],
+   "n": "Açúcar Branco Granulado",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/acucar-e-adocante/acucar-branco-granulado-pingo-doce-643460.html",
+   "doubt": 0
+  },
+  "acucar__2": {
+   "v": [
+    0.89,
+    "2026-12-28",
+    0
+   ],
+   "n": "açúcar auchan branco granulado 1kg",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/acucar-e-adocante/acucar/acucar-auchan-branco-granulado-1kg/4002514.html",
+   "doubt": 0
+  },
+  "alface__0": {
+   "v": [
+    1.12,
+    "2026-12-28",
+    0
+   ],
+   "n": "Alface Frisada Continente",
+   "url": "https://www.continente.pt/produto/alface-frisada-continente-2647366.html",
+   "doubt": 0
+  },
+  "alface__2": {
+   "v": [
+    0.6,
+    "2026-12-28",
+    0
+   ],
+   "n": "alface frisada kg produto local",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/legumes/alface-e-agriao/alface-frisada-kg-produto-local/22036.html",
+   "doubt": 0
+  },
+  "alho__0": {
+   "v": [
+    5.98,
+    "2026-12-28",
+    0
+   ],
+   "n": "Alho Seco Continente",
+   "url": "https://www.continente.pt/produto/alho-seco-continente-4599477.html",
+   "doubt": 0
+  },
+  "alho__1": {
+   "v": [
+    6.69,
+    "2026-12-28",
+    0
+   ],
+   "n": "Alho Seco",
+   "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/alho-seco-nossa-fruta-e-legumes-906848.html",
+   "doubt": 0
+  },
+  "alho__2": {
+   "v": [
+    5.98,
+    "2026-12-28",
+    0
+   ],
+   "n": "alho seco auchan 400g",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/alho-seco-auchan-400g/3482479.html",
+   "doubt": 0
+  },
+  "arroz__0": {
+   "v": [
+    1.08,
+    "2026-12-28",
+    0
+   ],
+   "n": "Arroz Agulha Pack Poupança Continente",
+   "url": "https://www.continente.pt/produto/arroz-agulha-pack-poupanca-continente-8252351.html",
+   "doubt": 0
+  },
+  "arroz__1": {
+   "v": [
+    1.15,
+    "2026-12-28",
+    0
+   ],
+   "n": "Arroz Agulha Europa",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/arroz/arroz-agulha-europa-pingo-doce-651178.html",
+   "doubt": 0
+  },
+  "arroz__2": {
+   "v": [
+    1.15,
+    "2026-12-28",
+    0
+   ],
+   "n": "arroz agulha vida auchan extra longo branqueado cultivamos o bom1kg",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/arroz-e-massa/arroz/arroz-agulha-vida-auchan-extra-longo-branqueado-cultivamos-o-bom1kg/1105426.html",
+   "doubt": 0
+  },
+  "atum__0": {
+   "v": [
+    0.85,
+    "2026-12-28",
+    0
+   ],
+   "n": "Atum em Óleo Tritão",
+   "url": "https://www.continente.pt/produto/atum-em-oleo-tritao-8613074.html",
+   "doubt": 0
+  },
+  "atum__1": {
+   "v": [
+    0.99,
+    "2026-12-28",
+    0
+   ],
+   "n": "Atum Posta em Óleo",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/conservas/atum/atum-posta-em-oleo-pingo-doce-753720.html",
+   "doubt": 0
+  },
+  "atum__2": {
+   "v": [
+    0.79,
+    "2026-12-28",
+    0
+   ],
+   "n": "atum polegar em óleo 110 (72)g",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/conservas/atum/atum-polegar-em-oleo-110-%2872%29g/3877262.html",
+   "doubt": 0
+  },
+  "aveia__0": {
+   "v": [
+    1.59,
+    "2026-12-28",
+    0
+   ],
+   "n": "Flocos de Aveia Finos Continente Equilíbrio",
+   "url": "https://www.continente.pt/produto/flocos-de-aveia-finos-continente-equilibrio-9001945.html",
+   "doubt": 0
+  },
+  "aveia__1": {
+   "v": [
+    1.65,
+    "2026-12-28",
+    0
+   ],
+   "n": "Flocos de Aveia Integral Finos",
+   "url": "https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/cereais-barras-e-bolsas-de-fruta/cereais-linha-e-fibra/flocos-de-aveia-integral-finos-pingo-doce-1011748.html",
+   "doubt": 0
+  },
+  "aveia__2": {
+   "v": [
+    1.45,
+    "2026-12-28",
+    0
+   ],
+   "n": "flocos de aveia auchan finos e integrais 1 kg",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/cereais-e-barras/flocos-cereais/flocos-de-aveia-auchan-finos-e-integrais-1-kg/3910508.html",
+   "doubt": 0
+  },
+  "batata__0": {
+   "v": [
+    1.14,
+    "2026-12-28",
+    0
+   ],
+   "n": "Batata Branca Continente",
+   "url": "https://www.continente.pt/produto/batata-branca-continente-7577946.html",
+   "doubt": 0
+  },
+  "batata__1": {
+   "v": [
+    1.14,
+    "2026-12-28",
+    0
+   ],
+   "n": "Batata Branca Embalada",
+   "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-branca-embalada-nossa-fruta-e-legumes-694769.html",
+   "doubt": 0
+  },
+  "batata__2": {
+   "v": [
+    1.12,
+    "2026-12-28",
+    0
+   ],
+   "n": "batata auchan 5 kg",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/batata-auchan-5-kg/3483252.html",
+   "doubt": 0
+  },
+  "carne__0": {
+   "v": [
+    8.88,
+    "2026-12-28",
+    0
+   ],
+   "n": "Preparado de Carne Picada Mista Continente",
+   "url": "https://www.continente.pt/produto/preparado-de-carne-picada-mista-continente-7993967.html",
+   "doubt": 0
+  },
+  "carne__2": {
+   "v": [
+    11.69,
+    "2026-12-28",
+    0
+   ],
+   "n": "preparado de carne picada de bovino 1kg",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/talho/hamburgueres-e-carne-picada/preparado-de-carne-picada-de-bovino-1kg/3667063.html",
+   "doubt": 0
+  },
+  "cebola__0": {
+   "v": [
+    1.15,
+    "2026-12-28",
+    0
+   ],
+   "n": "Cebola Zero Desperdício Continente",
+   "url": "https://www.continente.pt/produto/cebola-zero-desperdicio-continente-3618608.html",
+   "doubt": 0
+  },
+  "cebola__2": {
+   "v": [
+    1.24,
+    "2026-12-28",
+    0
+   ],
+   "n": "cebola auchan 2 kg",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/cebola-auchan-2-kg/3653518.html",
+   "doubt": 0
+  },
+  "cenoura__0": {
+   "v": [
+    1.09,
+    "2026-12-28",
+    0
+   ],
+   "n": "Cenoura Continente",
+   "url": "https://www.continente.pt/produto/cenoura-continente-5063155.html",
+   "doubt": 0
+  },
+  "cenoura__1": {
+   "v": [
+    0.99,
+    "2026-12-28",
+    0
+   ],
+   "n": "Cenoura Embalada",
+   "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/cenoura-embalada-os-nossos-frescos-906668.html",
+   "doubt": 0
+  },
+  "cenoura__2": {
+   "v": [
+    0.89,
+    "2026-12-28",
+    0
+   ],
+   "n": "cenoura auchan cultivamos o bom kg",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/cenoura-auchan-cultivamos-o-bom-kg/3374234.html",
+   "doubt": 0
+  },
+  "couve__0": {
+   "v": [
+    1.69,
+    "2026-12-28",
+    0
+   ],
+   "n": "Couve Lombarda/Saboia Continente",
+   "url": "https://www.continente.pt/produto/couve-lombarda-saboia-continente-2076771.html",
+   "doubt": 0
+  },
+  "couve__1": {
+   "v": [
+    0.69,
+    "2026-12-28",
+    0
+   ],
+   "n": "Couve Portuguesa",
+   "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/couve-portuguesa-nossa-fruta-e-legumes-56575.html",
+   "doubt": 0
+  },
+  "couve__2": {
+   "v": [
+    0.99,
+    "2026-12-28",
+    0
+   ],
+   "n": "couve portuguesa kg",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/legumes/couves-brocolos-e-espinafres/couve-portuguesa-kg/22005.html",
+   "doubt": 0
+  },
+  "farinha__0": {
+   "v": [
+    0.59,
+    "2026-12-28",
+    0
+   ],
+   "n": "Farinha de Trigo T55 Sem Fermento Continente",
+   "url": "https://www.continente.pt/produto/farinha-de-trigo-t55-sem-fermento-continente-2388667.html",
+   "doubt": 0
+  },
+  "farinha__1": {
+   "v": [
+    0.69,
+    "2026-12-28",
+    0
+   ],
+   "n": "Farinha de Trigo Tipo 55 sem Fermento",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/farinha-de-trigo-tipo-55-sem-fermento-pingo-doce-650222.html",
+   "doubt": 0
+  },
+  "farinha__2": {
+   "v": [
+    0.69,
+    "2026-12-28",
+    0
+   ],
+   "n": "farinha de trigo t55 auchan 1kg",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/farinha/farinha-trigo/farinha-de-trigo-t55-auchan-1kg/4039834.html",
+   "doubt": 0
+  },
+  "fermento__0": {
+   "v": [
+    2.25,
+    "2026-12-28",
+    0
+   ],
+   "n": "Fermento de Padeiro Continente",
+   "url": "https://www.continente.pt/produto/fermento-de-padeiro-continente-8785678.html",
+   "doubt": 0
+  },
+  "fermento__1": {
+   "v": [
+    4.52,
+    "2026-12-28",
+    0
+   ],
+   "n": "Fermento de Padeiro em Pó",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/fermento-de-padeiro-em-po-fermipan-924371.html",
+   "doubt": 0
+  },
+  "fermento__2": {
+   "v": [
+    4.52,
+    "2026-12-28",
+    0
+   ],
+   "n": "fermento fermipan 44g",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/leite-condensado-e-preparado-para-bolos/aromas-fermento-e-corantes/fermento-fermipan-44g/1149042.html",
+   "doubt": 0
+  },
+  "frade__0": {
+   "v": [
+    1.95,
+    "2026-12-28",
+    0
+   ],
+   "n": "Feijão Frade Continente",
+   "url": "https://www.continente.pt/produto/feijao-frade-continente-7690852.html",
+   "doubt": 0
+  },
+  "frade__1": {
+   "v": [
+    1.96,
+    "2026-12-28",
+    0
+   ],
+   "n": "Feijão Frade Seco",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/leguminosas/feijao-frade-seco-pingo-doce-906316.html",
+   "doubt": 0
+  },
+  "frade__2": {
+   "v": [
+    2.3,
+    "2026-12-28",
+    0
+   ],
+   "n": "feijão frade seco auchan 500g",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/conservas/vegetais-secos/feijao-frade-seco-auchan-500g/4042200.html",
+   "doubt": 0
+  },
+  "frango__0": {
+   "v": [
+    2.49,
+    "2026-12-28",
+    0
+   ],
+   "n": "Frango Inteiro com Miúdos Continente",
+   "url": "https://www.continente.pt/produto/frango-inteiro-com-miudos-continente-8780471.html",
+   "doubt": 0
+  },
+  "frango__1": {
+   "v": [
+    2.49,
+    "2026-12-28",
+    0
+   ],
+   "n": "Frango Inteiro com Miúdos",
+   "url": "https://www.pingodoce.pt/home/produtos/talho/aves/frango/frango-inteiro-com-miudos-nosso-talho-378378.html",
+   "doubt": 0
+  },
+  "frango__2": {
+   "v": [
+    2.49,
+    "2026-12-28",
+    0
+   ],
+   "n": "frango inteiro com miúdos em saco auchan kg",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/talho/frango-e-galinha/frango-inteiro-com-miudos-em-saco-auchan-kg/2696374.html",
+   "doubt": 0
+  },
+  "fruta__0": {
+   "v": [
+    0.24,
+    "2026-12-28",
+    0
+   ],
+   "n": "Banana Continente",
+   "url": "https://www.continente.pt/produto/banana-continente-2597619.html",
+   "doubt": 0
+  },
+  "fruta__1": {
+   "v": [
+    0.24,
+    "2026-12-28",
+    0
+   ],
+   "n": "Banana Importada",
+   "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/banana-importada-nossa-fruta-e-legumes-43218.html",
+   "doubt": 0
+  },
+  "fruta__2": {
+   "v": [
+    0.24,
+    "2026-12-28",
+    0
+   ],
+   "n": "banana del monte kg",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/fruta/banana-e-frutos-tropicais/banana-del-monte-kg/234229.html",
+   "doubt": 0
+  },
+  "grao__0": {
+   "v": [
+    1.78,
+    "2026-12-28",
+    0
+   ],
+   "n": "Grão de Bico Continente",
+   "url": "https://www.continente.pt/produto/grao-de-bico-continente-2733489.html",
+   "doubt": 0
+  },
+  "grao__1": {
+   "v": [
+    1.78,
+    "2026-12-28",
+    0
+   ],
+   "n": "Grão de Bico Seco",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/leguminosas/grao-de-bico-seco-pingo-doce-906319.html",
+   "doubt": 0
+  },
+  "grao__2": {
+   "v": [
+    2.1,
+    "2026-12-28",
+    0
+   ],
+   "n": "grão de bico seco auchan 500g",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/conservas/vegetais-secos/grao-de-bico-seco-auchan-500g/4042208.html",
+   "doubt": 0
+  },
+  "iogurte__0": {
+   "v": [
+    1.49,
+    "2026-12-28",
+    0
+   ],
+   "n": "Iogurte Natural Continente",
+   "url": "https://www.continente.pt/produto/iogurte-natural-continente-6804954.html",
+   "doubt": 0
+  },
+  "iogurte__1": {
+   "v": [
+    1.39,
+    "2026-12-28",
+    0
+   ],
+   "n": "Iogurte Natural Pack 8",
+   "url": "https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-natural-pack-8-pingo-doce-969872.html",
+   "doubt": 0
+  },
+  "iogurte__2": {
+   "v": [
+    1.39,
+    "2026-12-28",
+    0
+   ],
+   "n": "iogurte auchan natural 8x125g",
+   "url": "https://www.auchan.pt/pt/alimentacao/produtos-lacteos/iogurtes/magros-e-naturais/iogurte-auchan-natural-8x125g/1042304.html",
+   "doubt": 0
+  },
+  "leite__0": {
+   "v": [
+    0.82,
+    "2026-12-28",
+    0
+   ],
+   "n": "Leite UHT Meio Gordo Continente",
+   "url": "https://www.continente.pt/produto/leite-uht-meio-gordo-continente-8952652.html",
+   "doubt": 0
+  },
+  "leite__1": {
+   "v": [
+    0.85,
+    "2026-12-28",
+    0
+   ],
+   "n": "Leite UHT Meio Gordo",
+   "url": "https://www.pingodoce.pt/home/produtos/leite-e-bebidas-vegetais/leite/leite-meio-gordo-e-gordo%E2%80%8B/leite-uht-meio-gordo-pingo-doce-48150.html",
+   "doubt": 0
+  },
+  "leite__2": {
+   "v": [
+    0.85,
+    "2026-12-28",
+    0
+   ],
+   "n": "leite uht auchan meio gordo 1l",
+   "url": "https://www.auchan.pt/pt/alimentacao/produtos-lacteos/leites/leite-uht/leite-uht-auchan-meio-gordo-1l/3010403.html",
+   "doubt": 0
+  },
+  "oleo__0": {
+   "v": [
+    1.55,
+    "2026-12-28",
+    0
+   ],
+   "n": "Óleo Alimentar Gesi",
+   "url": "https://www.continente.pt/produto/oleo-alimentar-gesi-4603911.html",
+   "doubt": 0
+  },
+  "oleo__1": {
+   "v": [
+    1.76,
+    "2026-12-28",
+    0
+   ],
+   "n": "Óleo Alimentar",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/azeite-oleo-e-vinagre/oleo/oleo-alimentar-pingo-doce-884221.html",
+   "doubt": 0
+  },
+  "oleo__2": {
+   "v": [
+    1.79,
+    "2026-12-28",
+    0
+   ],
+   "n": "óleo alimentar auchan 1l",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/oleo-girassol-amendoim-e-vegetal/oleo-alimentar-auchan-1l/3994247.html",
+   "doubt": 0
+  },
+  "ovos__0": {
+   "v": [
+    2.99,
+    "2026-12-28",
+    0
+   ],
+   "n": "Ovos de Solo Classe M Continente",
+   "url": "https://www.continente.pt/produto/ovos-de-solo-classe-m-continente-7284496.html",
+   "doubt": 0
+  },
+  "ovos__1": {
+   "v": [
+    2.99,
+    "2026-12-28",
+    0
+   ],
+   "n": "Ovos de Solo Classe M",
+   "url": "https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/ovos-de-solo-classe-m-pingo-doce-889028.html",
+   "doubt": 0
+  },
+  "ovos__2": {
+   "v": [
+    2.88,
+    "2026-12-28",
+    0
+   ],
+   "n": "ovos galinhas solo auchan classe m 24un",
+   "url": "https://www.auchan.pt/pt/alimentacao/produtos-lacteos/ovos/ovos-galinhas-criadas-no-solo/ovos-galinhas-solo-auchan-classe-m-24un/446856.html",
+   "doubt": 0
+  },
+  "queijo__0": {
+   "v": [
+    7.98,
+    "2026-12-28",
+    0
+   ],
+   "n": "Queijo Flamengo Fatiado Continente",
+   "url": "https://www.continente.pt/produto/queijo-flamengo-fatiado-continente-2888438.html",
+   "doubt": 0
+  },
+  "queijo__1": {
+   "v": [
+    7.98,
+    "2026-12-28",
+    0
+   ],
+   "n": "Queijo Flamengo Fatiado",
+   "url": "https://www.pingodoce.pt/home/produtos/charcutaria-e-queijos/queijos/queijo-fatiado-e-bola%E2%80%8B/queijo-flamengo-fatiado-pingo-doce-996980.html",
+   "doubt": 0
+  },
+  "queijo__2": {
+   "v": [
+    7.98,
+    "2026-12-28",
+    0
+   ],
+   "n": "queijo flamengo polegar fatias 400gr",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/queijaria/queijo-fatiado-e-barra/queijo-flamengo-polegar-fatias-400gr/3704359.html",
+   "doubt": 0
+  },
+  "sal__0": {
+   "v": [
+    0.35,
+    "2026-12-28",
+    0
+   ],
+   "n": "Sal Grosso Continente",
+   "url": "https://www.continente.pt/produto/sal-grosso-continente-5621031.html",
+   "doubt": 0
+  },
+  "sal__1": {
+   "v": [
+    0.29,
+    "2026-12-28",
+    0
+   ],
+   "n": "Sal Grosso",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/sal/sal-grosso-pingo-doce-1960.html",
+   "doubt": 0
+  },
+  "sal__2": {
+   "v": [
+    0.29,
+    "2026-12-28",
+    0
+   ],
+   "n": "sal marinho auchan grosso 1kg",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/sal-ervas-e-temperos/sal/sal-marinho-auchan-grosso-1kg/4055031.html",
+   "doubt": 0
+  },
+  "tomate__0": {
+   "v": [
+    1.99,
+    "2026-12-28",
+    0
+   ],
+   "n": "Tomate Chucha Continente",
+   "url": "https://www.continente.pt/produto/tomate-chucha-continente-2076838.html",
+   "doubt": 0
+  },
+  "tomate__1": {
+   "v": [
+    2.49,
+    "2026-12-28",
+    0
+   ],
+   "n": "Tomate Redondo 70/95",
+   "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/tomates-pepinos-e-pimentos/tomate-redondo-70%2F95-nossa-fruta-e-legumes-32816.html",
+   "doubt": 0
+  },
+  "tomate__2": {
+   "v": [
+    2.49,
+    "2026-12-28",
+    0
+   ],
+   "n": "tomate kg",
+   "url": "https://www.auchan.pt/pt/produtos-frescos/legumes/tomate-pepino-e-pimentos/tomate-kg/294878.html",
+   "doubt": 0
+  },
+  "vinagre__0": {
+   "v": [
+    1.1,
+    "2026-12-28",
+    0
+   ],
+   "n": "Vinagre de Vinho Tinto Continente",
+   "url": "https://www.continente.pt/produto/vinagre-de-vinho-tinto-continente-2649341.html",
+   "doubt": 0
+  },
+  "vinagre__1": {
+   "v": [
+    0.75,
+    "2026-12-28",
+    0
+   ],
+   "n": "Vinagre de Vinho Branco",
+   "url": "https://www.pingodoce.pt/home/produtos/mercearia/azeite-oleo-e-vinagre/vinagre/vinagre-de-vinho-branco-pingo-doce-648564.html",
+   "doubt": 0
+  },
+  "vinagre__2": {
+   "v": [
+    0.75,
+    "2026-12-28",
+    0
+   ],
+   "n": "vinagre auchan de vinho branco 1l",
+   "url": "https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/vinagre/vinagre-auchan-de-vinho-branco-1l/847356.html",
+   "doubt": 0
+  }
+ }
+}
