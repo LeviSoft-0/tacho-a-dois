@@ -1,0 +1,32 @@
+name: App e preços
+on:
+  push: {branches: [main]}
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5,10,15,20 * * *'
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: {group: app, cancel-in-progress: false}
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: {name: github-pages, url: '${{ steps.d.outputs.page_url }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler preços
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[precos]')
+        continue-on-error: true
+        run: python3 scripts/prices.py
+      - name: Guardar preços
+        run: |
+          git add prices.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'Tacho a Dois'
+          git config user.email 'actions@users.noreply.github.com'
+          git commit -m 'Preços atualizados'
+          git pull --rebase && git push
+      - run: mkdir _site && cp index.html manifest.webmanifest sw.js prices.json *.png _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: d
+        uses: actions/deploy-pages@v4
