@@ -170,7 +170,7 @@ const rcost=r=>Object.entries(R[r]?.[2]||{}).reduce((a,[i,n])=>a+cost(i,n),0);
 const meal=(d,i)=>{const m=st.meals[iso(d)+'_'+i]||{};return{...m,r:m.r||plan(d,i)}};
 
 /* Sincronização entre telemóveis (Supabase). A chave é pública; o que protege os dados é o código da casa. */
-const SB={url:'',key:''};
+const SB={url:'https://ndroxwmliqfqsomhdstd.supabase.co',key:'sb_publishable_mv_VzwxMVqC6mS7tetCp0w_-Uo9P5-X'};
 const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');v===null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
 let casa=LS('casa'),dirty=LS('dirty')||{},syncing=false,again=false,syncT,syncAt=0,syncErr='';
 const SYNCED=c=>c in st&&c!=='web'&&c!=='photos';
