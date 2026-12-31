@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T01:13:50+00:00",
+ "at": "2026-12-31T12:35:33+00:00",
  "web": {
   "acucar__0": {
    "v": [
@@ -233,13 +233,15 @@
   },
   "cebola__2": {
    "v": [
-    1.24,
+    0.99,
     "2026-12-31",
     0
    ],
    "n": "cebola auchan 2 kg",
    "url": "https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/cebola-auchan-2-kg/3653518.html",
-   "doubt": 0
+   "doubt": 0,
+   "prev": 1.24,
+   "chg": "2026-12-31"
   },
   "cenoura__0": {
    "v": [
