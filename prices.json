@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T03:00:05+00:00",
+ "at": "2027-01-01T13:02:49+00:00",
  "web": {
   "acucar__0": {
    "v": [
@@ -183,13 +183,15 @@
   },
   "batata__1": {
    "v": [
-    1.14,
+    1.79,
     "2027-01-01",
     0
    ],
-   "n": "Batata Branca Embalada",
-   "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-branca-embalada-nossa-fruta-e-legumes-694769.html",
-   "doubt": 0
+   "n": "Batata Branca a Granel",
+   "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-branca-a-granel-nossa-fruta-e-legumes-690986.html",
+   "doubt": 0,
+   "prev": 1.14,
+   "chg": "2027-01-01"
   },
   "batata__2": {
    "v": [
