@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T21:26:37+00:00",
+ "at": "2027-01-02T02:49:11+00:00",
  "web": {
   "acucar__0": {
    "v": [
     0.89,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Açúcar Branco Continente",
@@ -14,7 +14,7 @@
   "acucar__1": {
    "v": [
     0.89,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Açúcar Branco Granulado",
@@ -24,7 +24,7 @@
   "acucar__2": {
    "v": [
     0.89,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "açúcar auchan branco granulado 1kg",
@@ -34,7 +34,7 @@
   "alface__0": {
    "v": [
     1.12,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Alface Frisada Continente",
@@ -44,7 +44,7 @@
   "alface__2": {
    "v": [
     0.6,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "alface frisada kg produto local",
@@ -54,7 +54,7 @@
   "alho__0": {
    "v": [
     5.98,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Alho Seco Continente",
@@ -64,7 +64,7 @@
   "alho__1": {
    "v": [
     6.69,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Alho Seco",
@@ -74,7 +74,7 @@
   "alho__2": {
    "v": [
     5.98,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "alho seco auchan 400g",
@@ -84,7 +84,7 @@
   "arroz__0": {
    "v": [
     1.08,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Arroz Agulha Pack Poupança Continente",
@@ -94,7 +94,7 @@
   "arroz__1": {
    "v": [
     1.15,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Arroz Agulha Europa",
@@ -104,7 +104,7 @@
   "arroz__2": {
    "v": [
     1.15,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "arroz agulha vida auchan extra longo branqueado cultivamos o bom1kg",
@@ -113,18 +113,20 @@
   },
   "atum__0": {
    "v": [
-    0.85,
-    "2027-01-01",
+    0.93,
+    "2027-01-02",
     0
    ],
    "n": "Atum em Óleo Tritão",
    "url": "https://www.continente.pt/produto/atum-em-oleo-tritao-8613074.html",
-   "doubt": 0
+   "doubt": 0,
+   "prev": 0.85,
+   "chg": "2027-01-02"
   },
   "atum__1": {
    "v": [
     0.99,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Atum Posta em Óleo",
@@ -134,7 +136,7 @@
   "atum__2": {
    "v": [
     0.79,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "atum polegar em óleo 110 (72)g",
@@ -144,7 +146,7 @@
   "aveia__0": {
    "v": [
     1.59,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Flocos de Aveia Finos Continente Equilíbrio",
@@ -154,7 +156,7 @@
   "aveia__1": {
    "v": [
     1.65,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Flocos de Aveia Integral Finos",
@@ -164,7 +166,7 @@
   "aveia__2": {
    "v": [
     1.45,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "flocos de aveia auchan finos e integrais 1 kg",
@@ -174,7 +176,7 @@
   "batata__0": {
    "v": [
     1.14,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Batata Vermelha Continente",
@@ -184,7 +186,7 @@
   "batata__1": {
    "v": [
     1.79,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Batata Branca a Granel",
@@ -196,7 +198,7 @@
   "batata__2": {
    "v": [
     1.12,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "batata auchan 5 kg",
@@ -206,7 +208,7 @@
   "carne__0": {
    "v": [
     9.44,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Preparado de Carne Picada Mista Continente",
@@ -218,7 +220,7 @@
   "carne__2": {
    "v": [
     11.69,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "preparado de carne picada de bovino 1kg",
@@ -228,7 +230,7 @@
   "cebola__0": {
    "v": [
     1.15,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Cebola Zero Desperdício Continente",
@@ -238,7 +240,7 @@
   "cebola__2": {
    "v": [
     0.99,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "cebola auchan 2 kg",
@@ -250,7 +252,7 @@
   "cenoura__0": {
    "v": [
     0.99,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Cenoura Continente",
@@ -262,7 +264,7 @@
   "cenoura__1": {
    "v": [
     0.99,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Cenoura Embalada",
@@ -272,7 +274,7 @@
   "cenoura__2": {
    "v": [
     1.09,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "cenoura auchan cultivamos o bom kg",
@@ -284,7 +286,7 @@
   "couve__0": {
    "v": [
     0.99,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Couve Portuguesa / Penca Continente",
@@ -296,7 +298,7 @@
   "couve__1": {
    "v": [
     0.69,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Couve Portuguesa",
@@ -306,7 +308,7 @@
   "couve__2": {
    "v": [
     0.99,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "couve portuguesa kg",
@@ -315,18 +317,20 @@
   },
   "farinha__0": {
    "v": [
-    0.59,
-    "2027-01-01",
+    0.69,
+    "2027-01-02",
     0
    ],
    "n": "Farinha de Trigo T55 Sem Fermento Continente",
    "url": "https://www.continente.pt/produto/farinha-de-trigo-t55-sem-fermento-continente-2388667.html",
-   "doubt": 0
+   "doubt": 0,
+   "prev": 0.59,
+   "chg": "2027-01-02"
   },
   "farinha__1": {
    "v": [
     0.69,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Farinha de Trigo Tipo 55 sem Fermento",
@@ -336,7 +340,7 @@
   "farinha__2": {
    "v": [
     0.69,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "farinha de trigo t55 auchan 1kg",
@@ -346,7 +350,7 @@
   "fermento__0": {
    "v": [
     2.25,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Fermento de Padeiro Continente",
@@ -356,7 +360,7 @@
   "fermento__1": {
    "v": [
     4.52,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Fermento de Padeiro em Pó",
@@ -366,7 +370,7 @@
   "fermento__2": {
    "v": [
     4.52,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "fermento fermipan 44g",
@@ -376,7 +380,7 @@
   "frade__0": {
    "v": [
     1.95,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Feijão Frade Continente",
@@ -386,7 +390,7 @@
   "frade__1": {
    "v": [
     1.96,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Feijão Frade Seco",
@@ -396,7 +400,7 @@
   "frade__2": {
    "v": [
     2.3,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "feijão frade seco auchan 500g",
@@ -406,7 +410,7 @@
   "frango__0": {
    "v": [
     2.49,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Frango Inteiro com Miúdos Continente",
@@ -416,7 +420,7 @@
   "frango__1": {
    "v": [
     2.49,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Frango Inteiro com Miúdos",
@@ -426,7 +430,7 @@
   "frango__2": {
    "v": [
     2.49,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "frango inteiro com miúdos em saco auchan kg",
@@ -436,7 +440,7 @@
   "fruta__0": {
    "v": [
     0.24,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Banana Continente",
@@ -446,7 +450,7 @@
   "fruta__1": {
    "v": [
     0.24,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Banana Importada",
@@ -456,7 +460,7 @@
   "fruta__2": {
    "v": [
     0.24,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "banana del monte kg",
@@ -466,7 +470,7 @@
   "grao__0": {
    "v": [
     1.78,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Grão de Bico Continente",
@@ -476,7 +480,7 @@
   "grao__1": {
    "v": [
     1.78,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Grão de Bico Seco",
@@ -486,7 +490,7 @@
   "grao__2": {
    "v": [
     2.1,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "grão de bico seco auchan 500g",
@@ -496,7 +500,7 @@
   "iogurte__0": {
    "v": [
     1.49,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Iogurte Natural Continente",
@@ -506,7 +510,7 @@
   "iogurte__1": {
    "v": [
     1.39,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Iogurte Natural Pack 8",
@@ -526,7 +530,7 @@
   "leite__0": {
    "v": [
     0.82,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Leite UHT Meio Gordo Continente",
@@ -536,7 +540,7 @@
   "leite__1": {
    "v": [
     0.85,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Leite UHT Meio Gordo",
@@ -546,7 +550,7 @@
   "leite__2": {
    "v": [
     0.85,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "leite uht auchan meio gordo 1l",
@@ -556,7 +560,7 @@
   "oleo__0": {
    "v": [
     1.55,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Óleo Alimentar Gesi",
@@ -566,7 +570,7 @@
   "oleo__1": {
    "v": [
     1.76,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Óleo Alimentar",
@@ -576,7 +580,7 @@
   "oleo__2": {
    "v": [
     1.79,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "óleo alimentar auchan 1l",
@@ -586,7 +590,7 @@
   "ovos__0": {
    "v": [
     2.99,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Ovos de Solo Classe M Continente",
@@ -596,7 +600,7 @@
   "ovos__1": {
    "v": [
     2.99,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Ovos de Solo Classe M",
@@ -606,7 +610,7 @@
   "ovos__2": {
    "v": [
     2.88,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "ovos galinhas solo auchan classe m 24un",
@@ -616,7 +620,7 @@
   "queijo__0": {
    "v": [
     7.98,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Queijo Flamengo Fatiado Continente",
@@ -626,7 +630,7 @@
   "queijo__1": {
    "v": [
     7.98,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Queijo Flamengo Fatiado",
@@ -636,7 +640,7 @@
   "queijo__2": {
    "v": [
     7.98,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "queijo flamengo polegar fatias 400gr",
@@ -646,7 +650,7 @@
   "sal__0": {
    "v": [
     0.35,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Sal Grosso Continente",
@@ -656,7 +660,7 @@
   "sal__1": {
    "v": [
     0.29,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Sal Grosso",
@@ -666,7 +670,7 @@
   "sal__2": {
    "v": [
     0.29,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "sal marinho auchan grosso 1kg",
@@ -675,18 +679,20 @@
   },
   "tomate__0": {
    "v": [
-    1.99,
-    "2027-01-01",
+    2.49,
+    "2027-01-02",
     0
    ],
    "n": "Tomate Chucha Continente",
    "url": "https://www.continente.pt/produto/tomate-chucha-continente-2076838.html",
-   "doubt": 0
+   "doubt": 0,
+   "prev": 1.99,
+   "chg": "2027-01-02"
   },
   "tomate__1": {
    "v": [
     2.49,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Tomate Redondo 70/95",
@@ -696,7 +702,7 @@
   "tomate__2": {
    "v": [
     2.49,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "tomate kg",
@@ -706,7 +712,7 @@
   "vinagre__0": {
    "v": [
     1.1,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Vinagre de Vinho Tinto Continente",
@@ -716,7 +722,7 @@
   "vinagre__1": {
    "v": [
     0.75,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "Vinagre de Vinho Branco",
@@ -726,7 +732,7 @@
   "vinagre__2": {
    "v": [
     0.75,
-    "2027-01-01",
+    "2027-01-02",
     0
    ],
    "n": "vinagre auchan de vinho branco 1l",
